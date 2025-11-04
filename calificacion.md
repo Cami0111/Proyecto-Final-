@@ -1,0 +1,12 @@
+# 📝 Autoevaluación Individual del Proyecto Final
+
+## Autoevaluación Personal
+
+
+| Criterio | Puntaje (1-5) | Comentarios                                                                                                                                                                                                                                                         |
+| :--- |:--------------|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Responsabilidad y compromiso** | **5**         | cumpli con la estructura solicitada, la implementación de la jerarquía de clases base y la documentación obligatoria.                                                                                                                                               |
+| **Diseño orientado a objetos** | **4**         | implemente con éxito la **Herencia Múltiple Virtual**. El diseño de las clases es polimórfico, aunque el **uso** en el bucle principal de `main.cpp` no utiliza punteros/referencias a la clase base.                                                               |
+| **Documentación** | **5**         | La documentación es completa, incluyendo un **`README.md`** detallado y un **`uml.md`** con el Diagrama de Clases que visualiza la Herencia Múltiple y Virtual.                                                                                                     |
+| **Uso consciente de IA** | **3**         | La IA se usó como asistente para estructurar y redactar la documentación, y para guiar la implementación de requisitos. El código realmente me ayudo mucho la IA por lo cual me ayudo yo la use para hacer el proyecto como yo queria pero si me ayudo en casi todo |
+| **Subtotal autoevaluación** | **17 / 20**   |                                                                                                                                                                                                                                                                     |
